@@ -1,0 +1,1826 @@
+[
+  {
+    "id": "1",
+    "nameEn": "Chicken Breast",
+    "nameSr": "Pileća prsa",
+    "caloriesPer100g": 165,
+    "proteinPer100g": 31
+  },
+  {
+    "id": "2",
+    "nameEn": "Chicken Thigh",
+    "nameSr": "Pileći batak",
+    "caloriesPer100g": 209,
+    "proteinPer100g": 26
+  },
+  {
+    "id": "3",
+    "nameEn": "Ground Beef 10%",
+    "nameSr": "Mlevena junetina 10%",
+    "caloriesPer100g": 210,
+    "proteinPer100g": 26
+  },
+  {
+    "id": "4",
+    "nameEn": "Ground Beef 20%",
+    "nameSr": "Mlevena junetina 20%",
+    "caloriesPer100g": 280,
+    "proteinPer100g": 22
+  },
+  {
+    "id": "5",
+    "nameEn": "Turkey Breast",
+    "nameSr": "Ćureća prsa",
+    "caloriesPer100g": 135,
+    "proteinPer100g": 29
+  },
+  {
+    "id": "6",
+    "nameEn": "Pork Loin",
+    "nameSr": "Svinjski file",
+    "caloriesPer100g": 242,
+    "proteinPer100g": 27
+  },
+  {
+    "id": "7",
+    "nameEn": "Salmon",
+    "nameSr": "Losos",
+    "caloriesPer100g": 208,
+    "proteinPer100g": 20
+  },
+  {
+    "id": "8",
+    "nameEn": "Tuna",
+    "nameSr": "Tuna",
+    "caloriesPer100g": 132,
+    "proteinPer100g": 29
+  },
+  {
+    "id": "9",
+    "nameEn": "Eggs",
+    "nameSr": "Jaja",
+    "caloriesPer100g": 155,
+    "proteinPer100g": 13
+  },
+  {
+    "id": "10",
+    "nameEn": "Egg Whites",
+    "nameSr": "Belanca",
+    "caloriesPer100g": 52,
+    "proteinPer100g": 11
+  },
+  {
+    "id": "11",
+    "nameEn": "Beef Steak",
+    "nameSr": "Goveđi steak",
+    "caloriesPer100g": 250,
+    "proteinPer100g": 26
+  },
+  {
+    "id": "12",
+    "nameEn": "Beef Liver",
+    "nameSr": "Goveđa džigerica",
+    "caloriesPer100g": 135,
+    "proteinPer100g": 20
+  },
+  {
+    "id": "13",
+    "nameEn": "Beef Heart",
+    "nameSr": "Goveđe srce",
+    "caloriesPer100g": 165,
+    "proteinPer100g": 18
+  },
+  {
+    "id": "14",
+    "nameEn": "Pork Shoulder",
+    "nameSr": "Svinjsko plećka",
+    "caloriesPer100g": 270,
+    "proteinPer100g": 23
+  },
+  {
+    "id": "15",
+    "nameEn": "Pork Belly",
+    "nameSr": "Svinjska slanina",
+    "caloriesPer100g": 518,
+    "proteinPer100g": 9
+  },
+  {
+    "id": "16",
+    "nameEn": "Duck Breast",
+    "nameSr": "Pačja prsa",
+    "caloriesPer100g": 337,
+    "proteinPer100g": 19
+  },
+  {
+    "id": "17",
+    "nameEn": "Lamb Meat",
+    "nameSr": "Jagnjetina",
+    "caloriesPer100g": 294,
+    "proteinPer100g": 25
+  },
+  {
+    "id": "18",
+    "nameEn": "Veal",
+    "nameSr": "Teleće meso",
+    "caloriesPer100g": 172,
+    "proteinPer100g": 24
+  },
+  {
+    "id": "19",
+    "nameEn": "Ground Turkey",
+    "nameSr": "Mlevena ćuretina",
+    "caloriesPer100g": 150,
+    "proteinPer100g": 23
+  },
+  {
+    "id": "20",
+    "nameEn": "Cod",
+    "nameSr": "Bakalar",
+    "caloriesPer100g": 82,
+    "proteinPer100g": 18
+  },
+  {
+    "id": "21",
+    "nameEn": "Trout",
+    "nameSr": "Pastrmka",
+    "caloriesPer100g": 148,
+    "proteinPer100g": 20
+  },
+  {
+    "id": "22",
+    "nameEn": "Mackerel",
+    "nameSr": "Skuša",
+    "caloriesPer100g": 305,
+    "proteinPer100g": 18
+  },
+  {
+    "id": "23",
+    "nameEn": "Sardines",
+    "nameSr": "Sardine",
+    "caloriesPer100g": 208,
+    "proteinPer100g": 24
+  },
+  {
+    "id": "24",
+    "nameEn": "Shrimp",
+    "nameSr": "Kozice",
+    "caloriesPer100g": 99,
+    "proteinPer100g": 24
+  },
+  {
+    "id": "25",
+    "nameEn": "Cottage Cheese",
+    "nameSr": "Kuvani sir",
+    "caloriesPer100g": 98,
+    "proteinPer100g": 11
+  },
+  {
+    "id": "26",
+    "nameEn": "Greek Yogurt",
+    "nameSr": "Grčki jogurt",
+    "caloriesPer100g": 59,
+    "proteinPer100g": 10
+  },
+  {
+    "id": "27",
+    "nameEn": "Skyr",
+    "nameSr": "Skyr",
+    "caloriesPer100g": 60,
+    "proteinPer100g": 11
+  },
+  {
+    "id": "28",
+    "nameEn": "Mozzarella",
+    "nameSr": "Mozzarella",
+    "caloriesPer100g": 280,
+    "proteinPer100g": 22
+  },
+  {
+    "id": "29",
+    "nameEn": "Cheddar",
+    "nameSr": "Čedar",
+    "caloriesPer100g": 403,
+    "proteinPer100g": 25
+  },
+  {
+    "id": "30",
+    "nameEn": "Tofu",
+    "nameSr": "Tofu",
+    "caloriesPer100g": 76,
+    "proteinPer100g": 8
+  },
+  {
+    "id": "31",
+    "nameEn": "Tempeh",
+    "nameSr": "Tempeh",
+    "caloriesPer100g": 193,
+    "proteinPer100g": 19
+  },
+  {
+    "id": "32",
+    "nameEn": "Lentils",
+    "nameSr": "Sočivo",
+    "caloriesPer100g": 116,
+    "proteinPer100g": 9
+  },
+  {
+    "id": "33",
+    "nameEn": "Chickpeas",
+    "nameSr": "Slanutak",
+    "caloriesPer100g": 164,
+    "proteinPer100g": 9
+  },
+  {
+    "id": "34",
+    "nameEn": "Black Beans",
+    "nameSr": "Crni pasulj",
+    "caloriesPer100g": 132,
+    "proteinPer100g": 8
+  },
+  {
+    "id": "35",
+    "nameEn": "Red Beans",
+    "nameSr": "Crveni pasulj",
+    "caloriesPer100g": 127,
+    "proteinPer100g": 8
+  },
+  {
+    "id": "36",
+    "nameEn": "Peanut Butter",
+    "nameSr": "Putar od kikirikija",
+    "caloriesPer100g": 588,
+    "proteinPer100g": 25
+  },
+  {
+    "id": "37",
+    "nameEn": "Almonds",
+    "nameSr": "Bademi",
+    "caloriesPer100g": 579,
+    "proteinPer100g": 21
+  },
+  {
+    "id": "38",
+    "nameEn": "Walnuts",
+    "nameSr": "Orasi",
+    "caloriesPer100g": 654,
+    "proteinPer100g": 15
+  },
+  {
+    "id": "39",
+    "nameEn": "Protein Whey",
+    "nameSr": "Whey protein",
+    "caloriesPer100g": 400,
+    "proteinPer100g": 80
+  },
+  {
+    "id": "40",
+    "nameEn": "Casein Protein",
+    "nameSr": "Kazein protein",
+    "caloriesPer100g": 360,
+    "proteinPer100g": 80
+  },
+  {
+    "id": "41",
+    "nameEn": "Quinoa",
+    "nameSr": "Kinoa",
+    "caloriesPer100g": 120,
+    "proteinPer100g": 4
+  },
+  {
+    "id": "42",
+    "nameEn": "Turkey Leg",
+    "nameSr": "Ćureći batak",
+    "caloriesPer100g": 208,
+    "proteinPer100g": 28
+  },
+  {
+    "id": "43",
+    "nameEn": "Beef Tongue",
+    "nameSr": "Goveđi jezik",
+    "caloriesPer100g": 224,
+    "proteinPer100g": 19
+  },
+  {
+    "id": "44",
+    "nameEn": "Goat Meat",
+    "nameSr": "Kozje meso",
+    "caloriesPer100g": 143,
+    "proteinPer100g": 27
+  },
+  {
+    "id": "45",
+    "nameEn": "Rabbit Meat",
+    "nameSr": "Zečetina",
+    "caloriesPer100g": 173,
+    "proteinPer100g": 33
+  },
+  {
+    "id": "46",
+    "nameEn": "Seitan",
+    "nameSr": "Seitan",
+    "caloriesPer100g": 370,
+    "proteinPer100g": 75
+  },
+  {
+    "id": "47",
+    "nameEn": "Turkey Sausage",
+    "nameSr": "Ćureća kobasica",
+    "caloriesPer100g": 220,
+    "proteinPer100g": 18
+  },
+  {
+    "id": "48",
+    "nameEn": "Beef Sausage",
+    "nameSr": "Goveđa kobasica",
+    "caloriesPer100g": 290,
+    "proteinPer100g": 16
+  },
+  {
+    "id": "49",
+    "nameEn": "Chicken Wings",
+    "nameSr": "Pileća krilca",
+    "caloriesPer100g": 203,
+    "proteinPer100g": 30
+  },
+  {
+    "id": "50",
+    "nameEn": "Smoked Salmon",
+    "nameSr": "Dimljeni losos",
+    "caloriesPer100g": 180,
+    "proteinPer100g": 25
+  },
+
+  {
+    "id": "51",
+    "nameEn": "White Rice Cooked",
+    "nameSr": "Beli pirinač kuvan",
+    "caloriesPer100g": 130,
+    "proteinPer100g": 2.7
+  },
+  {
+    "id": "52",
+    "nameEn": "Brown Rice Cooked",
+    "nameSr": "Integralni pirinač kuvan",
+    "caloriesPer100g": 112,
+    "proteinPer100g": 2.6
+  },
+  {
+    "id": "53",
+    "nameEn": "Basmati Rice Cooked",
+    "nameSr": "Basmati pirinač kuvan",
+    "caloriesPer100g": 121,
+    "proteinPer100g": 3
+  },
+  {
+    "id": "54",
+    "nameEn": "Jasmine Rice Cooked",
+    "nameSr": "Jasmin pirinač kuvan",
+    "caloriesPer100g": 130,
+    "proteinPer100g": 2.8
+  },
+  {
+    "id": "55",
+    "nameEn": "Wild Rice",
+    "nameSr": "Divlji pirinač",
+    "caloriesPer100g": 101,
+    "proteinPer100g": 4
+  },
+  {
+    "id": "56",
+    "nameEn": "Quinoa",
+    "nameSr": "Kinoa",
+    "caloriesPer100g": 368,
+    "proteinPer100g": 14
+  },
+  {
+    "id": "57",
+    "nameEn": "Quinoa Cooked",
+    "nameSr": "Kinoa kuvana",
+    "caloriesPer100g": 120,
+    "proteinPer100g": 4
+  },
+  {
+    "id": "58",
+    "nameEn": "Bulgur",
+    "nameSr": "Bulgur",
+    "caloriesPer100g": 342,
+    "proteinPer100g": 12
+  },
+  {
+    "id": "59",
+    "nameEn": "Bulgur Cooked",
+    "nameSr": "Bulgur kuvan",
+    "caloriesPer100g": 83,
+    "proteinPer100g": 3
+  },
+  {
+    "id": "60",
+    "nameEn": "Couscous",
+    "nameSr": "Kuskus",
+    "caloriesPer100g": 376,
+    "proteinPer100g": 13
+  },
+  {
+    "id": "61",
+    "nameEn": "Couscous Cooked",
+    "nameSr": "Kuskus kuvan",
+    "caloriesPer100g": 112,
+    "proteinPer100g": 3.8
+  },
+  {
+    "id": "62",
+    "nameEn": "Buckwheat",
+    "nameSr": "Heljda",
+    "caloriesPer100g": 343,
+    "proteinPer100g": 13
+  },
+  {
+    "id": "63",
+    "nameEn": "Buckwheat Cooked",
+    "nameSr": "Heljda kuvana",
+    "caloriesPer100g": 92,
+    "proteinPer100g": 3.4
+  },
+  {
+    "id": "64",
+    "nameEn": "Barley",
+    "nameSr": "Ječam",
+    "caloriesPer100g": 354,
+    "proteinPer100g": 12
+  },
+  {
+    "id": "65",
+    "nameEn": "Barley Cooked",
+    "nameSr": "Ječam kuvan",
+    "caloriesPer100g": 123,
+    "proteinPer100g": 2.3
+  },
+  {
+    "id": "66",
+    "nameEn": "Oats Instant",
+    "nameSr": "Instant ovas",
+    "caloriesPer100g": 380,
+    "proteinPer100g": 13
+  },
+  {
+    "id": "67",
+    "nameEn": "Oats Steel Cut",
+    "nameSr": "Seckani ovas",
+    "caloriesPer100g": 375,
+    "proteinPer100g": 15
+  },
+  {
+    "id": "68",
+    "nameEn": "Whole Wheat Pasta",
+    "nameSr": "Integralna testenina",
+    "caloriesPer100g": 340,
+    "proteinPer100g": 13
+  },
+  {
+    "id": "69",
+    "nameEn": "White Pasta",
+    "nameSr": "Bela testenina",
+    "caloriesPer100g": 371,
+    "proteinPer100g": 12
+  },
+  {
+    "id": "70",
+    "nameEn": "Whole Wheat Bread",
+    "nameSr": "Integralni hleb",
+    "caloriesPer100g": 247,
+    "proteinPer100g": 9
+  },
+  {
+    "id": "71",
+    "nameEn": "White Bread",
+    "nameSr": "Beli hleb",
+    "caloriesPer100g": 266,
+    "proteinPer100g": 8
+  },
+  {
+    "id": "72",
+    "nameEn": "Corn",
+    "nameSr": "Kukuruz",
+    "caloriesPer100g": 365,
+    "proteinPer100g": 9
+  },
+  {
+    "id": "73",
+    "nameEn": "Corn Cooked",
+    "nameSr": "Kukuruz kuvan",
+    "caloriesPer100g": 96,
+    "proteinPer100g": 3.4
+  },
+  {
+    "id": "74",
+    "nameEn": "Rye",
+    "nameSr": "Raž",
+    "caloriesPer100g": 338,
+    "proteinPer100g": 10
+  },
+  {
+    "id": "75",
+    "nameEn": "Millet",
+    "nameSr": "Proso",
+    "caloriesPer100g": 378,
+    "proteinPer100g": 11
+  },
+  {
+    "id": "76",
+    "nameEn": "Amaranth",
+    "nameSr": "Amarant",
+    "caloriesPer100g": 371,
+    "proteinPer100g": 14
+  },
+  {
+    "id": "77",
+    "nameEn": "Amaranth Cooked",
+    "nameSr": "Amarant kuvan",
+    "caloriesPer100g": 102,
+    "proteinPer100g": 3.8
+  },
+  {
+    "id": "78",
+    "nameEn": "Tapioca",
+    "nameSr": "Tapioka",
+    "caloriesPer100g": 358,
+    "proteinPer100g": 0.2
+  },
+  {
+    "id": "79",
+    "nameEn": "Tapioca Cooked",
+    "nameSr": "Tapioka kuhana",
+    "caloriesPer100g": 160,
+    "proteinPer100g": 0.1
+  },
+  {
+    "id": "80",
+    "nameEn": "Potato",
+    "nameSr": "Krompir",
+    "caloriesPer100g": 77,
+    "proteinPer100g": 2
+  },
+  {
+    "id": "81",
+    "nameEn": "Potato Boiled",
+    "nameSr": "Krompir kuvan",
+    "caloriesPer100g": 87,
+    "proteinPer100g": 2
+  },
+  {
+    "id": "82",
+    "nameEn": "Sweet Potato",
+    "nameSr": "Batata",
+    "caloriesPer100g": 86,
+    "proteinPer100g": 1.6
+  },
+  {
+    "id": "83",
+    "nameEn": "Sweet Potato Boiled",
+    "nameSr": "Batata kuhana",
+    "caloriesPer100g": 90,
+    "proteinPer100g": 1.5
+  },
+  {
+    "id": "84",
+    "nameEn": "Polenta",
+    "nameSr": "Palenta",
+    "caloriesPer100g": 365,
+    "proteinPer100g": 8
+  },
+  {
+    "id": "85",
+    "nameEn": "Polenta Cooked",
+    "nameSr": "Palenta kuhana",
+    "caloriesPer100g": 70,
+    "proteinPer100g": 2
+  },
+  {
+    "id": "86",
+    "nameEn": "Semolina",
+    "nameSr": "Griz",
+    "caloriesPer100g": 360,
+    "proteinPer100g": 12
+  },
+  {
+    "id": "87",
+    "nameEn": "Semolina Cooked",
+    "nameSr": "Griz kuvan",
+    "caloriesPer100g": 110,
+    "proteinPer100g": 3
+  },
+  {
+    "id": "88",
+    "nameEn": "Rice Noodles",
+    "nameSr": "Pirinač rezanci",
+    "caloriesPer100g": 364,
+    "proteinPer100g": 4
+  },
+  {
+    "id": "89",
+    "nameEn": "Egg Noodles",
+    "nameSr": "Testenina sa jajima",
+    "caloriesPer100g": 384,
+    "proteinPer100g": 13
+  },
+  {
+    "id": "90",
+    "nameEn": "Spaghetti",
+    "nameSr": "Špagete",
+    "caloriesPer100g": 371,
+    "proteinPer100g": 13
+  },
+  {
+    "id": "91",
+    "nameEn": "Spaghetti Cooked",
+    "nameSr": "Špagete kuvane",
+    "caloriesPer100g": 158,
+    "proteinPer100g": 5
+  },
+  {
+    "id": "92",
+    "nameEn": "Macaroni",
+    "nameSr": "Makarone",
+    "caloriesPer100g": 371,
+    "proteinPer100g": 12
+  },
+  {
+    "id": "93",
+    "nameEn": "Macaroni Cooked",
+    "nameSr": "Makarone kuvane",
+    "caloriesPer100g": 160,
+    "proteinPer100g": 5
+  },
+  {
+    "id": "94",
+    "nameEn": "Whole Wheat Flour",
+    "nameSr": "Integralno brašno",
+    "caloriesPer100g": 340,
+    "proteinPer100g": 13
+  },
+  {
+    "id": "95",
+    "nameEn": "White Wheat Flour",
+    "nameSr": "Belo pšenično brašno",
+    "caloriesPer100g": 364,
+    "proteinPer100g": 10
+  },
+  {
+    "id": "96",
+    "nameEn": "Oat Flour",
+    "nameSr": "Ovas brašno",
+    "caloriesPer100g": 404,
+    "proteinPer100g": 16
+  },
+  {
+    "id": "97",
+    "nameEn": "Corn Flour",
+    "nameSr": "Kukuruzno brašno",
+    "caloriesPer100g": 365,
+    "proteinPer100g": 7
+  },
+  {
+    "id": "98",
+    "nameEn": "Rye Flour",
+    "nameSr": "Raženo brašno",
+    "caloriesPer100g": 357,
+    "proteinPer100g": 9
+  },
+  {
+    "id": "99",
+    "nameEn": "Chickpea Flour",
+    "nameSr": "Brašno od leblebija",
+    "caloriesPer100g": 387,
+    "proteinPer100g": 22
+  },
+  {
+    "id": "100",
+    "nameEn": "Lentil Flour",
+    "nameSr": "Brašno od sočiva",
+    "caloriesPer100g": 350,
+    "proteinPer100g": 24
+  },
+  {
+    "id": "101",
+    "nameEn": "Barley Flour",
+    "nameSr": "Ječmeno brašno",
+    "caloriesPer100g": 345,
+    "proteinPer100g": 11
+  },
+  {
+    "id": "102",
+    "nameEn": "Farro",
+    "nameSr": "Farro",
+    "caloriesPer100g": 337,
+    "proteinPer100g": 14
+  },
+  {
+    "id": "103",
+    "nameEn": "Farro Cooked",
+    "nameSr": "Farro kuvan",
+    "caloriesPer100g": 120,
+    "proteinPer100g": 4
+  },
+  {
+    "id": "104",
+    "nameEn": "Sorghum",
+    "nameSr": "Sirka",
+    "caloriesPer100g": 329,
+    "proteinPer100g": 11
+  },
+  {
+    "id": "105",
+    "nameEn": "Sorghum Cooked",
+    "nameSr": "Sirka kuhana",
+    "caloriesPer100g": 110,
+    "proteinPer100g": 3
+  },
+  {
+    "id": "106",
+    "nameEn": "Whole Grain Pasta",
+    "nameSr": "Testenina od celog zrna",
+    "caloriesPer100g": 350,
+    "proteinPer100g": 14
+  },
+  {
+    "id": "107",
+    "nameEn": "Rice Cake",
+    "nameSr": "Pirinač keks / pirinač galeta",
+    "caloriesPer100g": 387,
+    "proteinPer100g": 8
+  },
+  {
+    "id": "108",
+    "nameEn": "Potato Starch",
+    "nameSr": "Krompirov skrob",
+    "caloriesPer100g": 357,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "109",
+    "nameEn": "Corn Starch",
+    "nameSr": "Kukuruzni skrob",
+    "caloriesPer100g": 381,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "110",
+    "nameEn": "Wheat Bran",
+    "nameSr": "Pšenične mekinje",
+    "caloriesPer100g": 216,
+    "proteinPer100g": 16
+  },
+  {
+    "id": "111",
+    "nameEn": "Oatmeal Instant",
+    "nameSr": "Instant ovsena kaša",
+    "caloriesPer100g": 380,
+    "proteinPer100g": 13
+  },
+  {
+    "id": "112",
+    "nameEn": "Oatmeal Traditional",
+    "nameSr": "Tradicionalna ovsena kaša",
+    "caloriesPer100g": 365,
+    "proteinPer100g": 14
+  },
+  {
+    "id": "113",
+    "nameEn": "White Rice Flour",
+    "nameSr": "Brašno od belog pirinča",
+    "caloriesPer100g": 366,
+    "proteinPer100g": 6
+  },
+  {
+    "id": "114",
+    "nameEn": "Brown Rice Flour",
+    "nameSr": "Brašno od integralnog pirinča",
+    "caloriesPer100g": 363,
+    "proteinPer100g": 7
+  },
+  {
+    "id": "115",
+    "nameEn": "Millet Flour",
+    "nameSr": "Proso brašno",
+    "caloriesPer100g": 378,
+    "proteinPer100g": 11
+  },
+  {
+    "id": "116",
+    "nameEn": "Buckwheat Flour",
+    "nameSr": "Heljdino brašno",
+    "caloriesPer100g": 335,
+    "proteinPer100g": 13
+  },
+  {
+    "id": "117",
+    "nameEn": "Chia Seeds",
+    "nameSr": "Chia semenke",
+    "caloriesPer100g": 486,
+    "proteinPer100g": 17
+  },
+  {
+    "id": "118",
+    "nameEn": "Flaxseed",
+    "nameSr": "Laneno seme",
+    "caloriesPer100g": 534,
+    "proteinPer100g": 18
+  },
+  {
+    "id": "119",
+    "nameEn": "Barley Pearls",
+    "nameSr": "Ječam perle",
+    "caloriesPer100g": 354,
+    "proteinPer100g": 11
+  },
+  {
+    "id": "120",
+    "nameEn": "Gnocchi",
+    "nameSr": "Njoki",
+    "caloriesPer100g": 160,
+    "proteinPer100g": 4
+  },
+
+  {
+    "id": "121",
+    "nameEn": "Apple",
+    "nameSr": "Jabuka",
+    "caloriesPer100g": 52,
+    "proteinPer100g": 0.3
+  },
+  {
+    "id": "122",
+    "nameEn": "Banana",
+    "nameSr": "Banana",
+    "caloriesPer100g": 89,
+    "proteinPer100g": 1.1
+  },
+  {
+    "id": "123",
+    "nameEn": "Orange",
+    "nameSr": "Pomorandža",
+    "caloriesPer100g": 47,
+    "proteinPer100g": 0.9
+  },
+  {
+    "id": "124",
+    "nameEn": "Strawberries",
+    "nameSr": "Jagode",
+    "caloriesPer100g": 32,
+    "proteinPer100g": 0.7
+  },
+  {
+    "id": "125",
+    "nameEn": "Blueberries",
+    "nameSr": "Borovnice",
+    "caloriesPer100g": 57,
+    "proteinPer100g": 0.7
+  },
+  {
+    "id": "126",
+    "nameEn": "Grapes",
+    "nameSr": "Grožđe",
+    "caloriesPer100g": 69,
+    "proteinPer100g": 0.6
+  },
+
+  {
+    "id": "127",
+    "nameEn": "Broccoli",
+    "nameSr": "Brokoli",
+    "caloriesPer100g": 34,
+    "proteinPer100g": 2.8
+  },
+  {
+    "id": "128",
+    "nameEn": "Spinach",
+    "nameSr": "Spanać",
+    "caloriesPer100g": 23,
+    "proteinPer100g": 2.9
+  },
+  {
+    "id": "129",
+    "nameEn": "Potato",
+    "nameSr": "Krompir",
+    "caloriesPer100g": 77,
+    "proteinPer100g": 2
+  },
+  {
+    "id": "130",
+    "nameEn": "Carrot",
+    "nameSr": "Šargarepa",
+    "caloriesPer100g": 41,
+    "proteinPer100g": 0.9
+  },
+  {
+    "id": "131",
+    "nameEn": "Tomato",
+    "nameSr": "Paradajz",
+    "caloriesPer100g": 18,
+    "proteinPer100g": 0.9
+  },
+  {
+    "id": "132",
+    "nameEn": "Cucumber",
+    "nameSr": "Krastavac",
+    "caloriesPer100g": 16,
+    "proteinPer100g": 0.7
+  },
+  {
+    "id": "133",
+    "nameEn": "Zucchini",
+    "nameSr": "Tikvica",
+    "caloriesPer100g": 17,
+    "proteinPer100g": 1.2
+  },
+  {
+    "id": "134",
+    "nameEn": "Eggplant",
+    "nameSr": "Plavi patlidžan",
+    "caloriesPer100g": 25,
+    "proteinPer100g": 1
+  },
+  {
+    "id": "135",
+    "nameEn": "Cabbage",
+    "nameSr": "Kupus",
+    "caloriesPer100g": 25,
+    "proteinPer100g": 1.3
+  },
+  {
+    "id": "136",
+    "nameEn": "Lettuce",
+    "nameSr": "Zelena salata",
+    "caloriesPer100g": 15,
+    "proteinPer100g": 1.4
+  },
+  {
+    "id": "137",
+    "nameEn": "Peach",
+    "nameSr": "Breskva",
+    "caloriesPer100g": 39,
+    "proteinPer100g": 0.9
+  },
+  {
+    "id": "138",
+    "nameEn": "Pear",
+    "nameSr": "Kruška",
+    "caloriesPer100g": 57,
+    "proteinPer100g": 0.4
+  },
+  {
+    "id": "139",
+    "nameEn": "Plum",
+    "nameSr": "Šljiva",
+    "caloriesPer100g": 46,
+    "proteinPer100g": 0.7
+  },
+  {
+    "id": "140",
+    "nameEn": "Cherry",
+    "nameSr": "Trešnja",
+    "caloriesPer100g": 50,
+    "proteinPer100g": 1
+  },
+  {
+    "id": "141",
+    "nameEn": "Raspberry",
+    "nameSr": "Malina",
+    "caloriesPer100g": 52,
+    "proteinPer100g": 1.2
+  },
+  {
+    "id": "142",
+    "nameEn": "Blackberry",
+    "nameSr": "Kupina",
+    "caloriesPer100g": 43,
+    "proteinPer100g": 1.4
+  },
+  {
+    "id": "143",
+    "nameEn": "Mango",
+    "nameSr": "Mango",
+    "caloriesPer100g": 60,
+    "proteinPer100g": 0.8
+  },
+  {
+    "id": "144",
+    "nameEn": "Pineapple",
+    "nameSr": "Ananas",
+    "caloriesPer100g": 50,
+    "proteinPer100g": 0.5
+  },
+  {
+    "id": "145",
+    "nameEn": "Watermelon",
+    "nameSr": "Lubenica",
+    "caloriesPer100g": 30,
+    "proteinPer100g": 0.6
+  },
+  {
+    "id": "146",
+    "nameEn": "Melon",
+    "nameSr": "Dinja",
+    "caloriesPer100g": 34,
+    "proteinPer100g": 0.8
+  },
+  {
+    "id": "147",
+    "nameEn": "Kiwi",
+    "nameSr": "Kivi",
+    "caloriesPer100g": 61,
+    "proteinPer100g": 1.1
+  },
+  {
+    "id": "148",
+    "nameEn": "Lemon",
+    "nameSr": "Limun",
+    "caloriesPer100g": 29,
+    "proteinPer100g": 1.1
+  },
+  {
+    "id": "149",
+    "nameEn": "Lime",
+    "nameSr": "Limeta",
+    "caloriesPer100g": 30,
+    "proteinPer100g": 0.7
+  },
+  {
+    "id": "150",
+    "nameEn": "Avocado",
+    "nameSr": "Avokado",
+    "caloriesPer100g": 160,
+    "proteinPer100g": 2
+  },
+  {
+    "id": "151",
+    "nameEn": "Beetroot",
+    "nameSr": "Cvekla",
+    "caloriesPer100g": 43,
+    "proteinPer100g": 1.6
+  },
+  {
+    "id": "152",
+    "nameEn": "Celery",
+    "nameSr": "Celer",
+    "caloriesPer100g": 16,
+    "proteinPer100g": 0.7
+  },
+  {
+    "id": "153",
+    "nameEn": "Green Beans",
+    "nameSr": "Boranija",
+    "caloriesPer100g": 31,
+    "proteinPer100g": 1.8
+  },
+  {
+    "id": "154",
+    "nameEn": "Peas",
+    "nameSr": "Grašak",
+    "caloriesPer100g": 81,
+    "proteinPer100g": 5.4
+  },
+  {
+    "id": "155",
+    "nameEn": "Corn",
+    "nameSr": "Kukuruz",
+    "caloriesPer100g": 86,
+    "proteinPer100g": 3.2
+  },
+  {
+    "id": "156",
+    "nameEn": "Onion",
+    "nameSr": "Luk",
+    "caloriesPer100g": 40,
+    "proteinPer100g": 1.1
+  },
+  {
+    "id": "157",
+    "nameEn": "Garlic",
+    "nameSr": "Beli luk",
+    "caloriesPer100g": 149,
+    "proteinPer100g": 6.4
+  },
+  {
+    "id": "158",
+    "nameEn": "Red Pepper",
+    "nameSr": "Crvena paprika",
+    "caloriesPer100g": 31,
+    "proteinPer100g": 1
+  },
+  {
+    "id": "159",
+    "nameEn": "Yellow Pepper",
+    "nameSr": "Žuta paprika",
+    "caloriesPer100g": 27,
+    "proteinPer100g": 1
+  },
+  {
+    "id": "160",
+    "nameEn": "Green Pepper",
+    "nameSr": "Zelena paprika",
+    "caloriesPer100g": 20,
+    "proteinPer100g": 0.9
+  },
+  {
+    "id": "161",
+    "nameEn": "Radish",
+    "nameSr": "Rotkva",
+    "caloriesPer100g": 16,
+    "proteinPer100g": 0.7
+  },
+  {
+    "id": "162",
+    "nameEn": "Pumpkin",
+    "nameSr": "Bundeva",
+    "caloriesPer100g": 26,
+    "proteinPer100g": 1
+  },
+  {
+    "id": "163",
+    "nameEn": "Cauliflower",
+    "nameSr": "Karfiol",
+    "caloriesPer100g": 25,
+    "proteinPer100g": 1.9
+  },
+  {
+    "id": "164",
+    "nameEn": "Asparagus",
+    "nameSr": "Špargla",
+    "caloriesPer100g": 20,
+    "proteinPer100g": 2.2
+  },
+  {
+    "id": "165",
+    "nameEn": "Apricot",
+    "nameSr": "Kajsija",
+    "caloriesPer100g": 48,
+    "proteinPer100g": 1.4
+  },
+  {
+    "id": "166",
+    "nameEn": "Fig",
+    "nameSr": "Smokva",
+    "caloriesPer100g": 74,
+    "proteinPer100g": 0.8
+  },
+  {
+    "id": "167",
+    "nameEn": "Pomegranate",
+    "nameSr": "Nar",
+    "caloriesPer100g": 83,
+    "proteinPer100g": 1.7
+  },
+  {
+    "id": "168",
+    "nameEn": "Papaya",
+    "nameSr": "Papaja",
+    "caloriesPer100g": 43,
+    "proteinPer100g": 0.5
+  },
+  {
+    "id": "169",
+    "nameEn": "Passion Fruit",
+    "nameSr": "Marakuja",
+    "caloriesPer100g": 97,
+    "proteinPer100g": 2.2
+  },
+  {
+    "id": "170",
+    "nameEn": "Dragon Fruit",
+    "nameSr": "Zmajevo voće",
+    "caloriesPer100g": 60,
+    "proteinPer100g": 1.2
+  },
+  {
+    "id": "171",
+    "nameEn": "Cantaloupe",
+    "nameSr": "Kantalupa",
+    "caloriesPer100g": 34,
+    "proteinPer100g": 0.8
+  },
+  {
+    "id": "172",
+    "nameEn": "Honeydew",
+    "nameSr": "Medena dinja",
+    "caloriesPer100g": 36,
+    "proteinPer100g": 0.5
+  },
+  {
+    "id": "173",
+    "nameEn": "Rutabaga",
+    "nameSr": "Koleraba",
+    "caloriesPer100g": 37,
+    "proteinPer100g": 1.1
+  },
+  {
+    "id": "174",
+    "nameEn": "Turnip",
+    "nameSr": "Repa",
+    "caloriesPer100g": 28,
+    "proteinPer100g": 0.9
+  },
+  {
+    "id": "175",
+    "nameEn": "Leek",
+    "nameSr": "Praziluk",
+    "caloriesPer100g": 61,
+    "proteinPer100g": 1.5
+  },
+  {
+    "id": "176",
+    "nameEn": "Chard",
+    "nameSr": "Blitva",
+    "caloriesPer100g": 19,
+    "proteinPer100g": 1.8
+  },
+  {
+    "id": "177",
+    "nameEn": "Artichoke",
+    "nameSr": "Artičoka",
+    "caloriesPer100g": 47,
+    "proteinPer100g": 3.3
+  },
+  {
+    "id": "178",
+    "nameEn": "Okra",
+    "nameSr": "Bamija",
+    "caloriesPer100g": 33,
+    "proteinPer100g": 1.9
+  },
+  {
+    "id": "179",
+    "nameEn": "Kale",
+    "nameSr": "Kelj",
+    "caloriesPer100g": 35,
+    "proteinPer100g": 2.9
+  },
+  {
+    "id": "180",
+    "nameEn": "Brussels Sprouts",
+    "nameSr": "Prokelj",
+    "caloriesPer100g": 43,
+    "proteinPer100g": 3.4
+  },
+  {
+    "id": "181",
+    "nameEn": "Rhubarb",
+    "nameSr": "Rabarbara",
+    "caloriesPer100g": 21,
+    "proteinPer100g": 0.9
+  },
+  {
+    "id": "182",
+    "nameEn": "Gooseberry",
+    "nameSr": "Ogrozd",
+    "caloriesPer100g": 44,
+    "proteinPer100g": 0.9
+  },
+  {
+    "id": "183",
+    "nameEn": "Currant",
+    "nameSr": "Ribizla",
+    "caloriesPer100g": 56,
+    "proteinPer100g": 1.4
+  },
+  {
+    "id": "184",
+    "nameEn": "Date",
+    "nameSr": "Urma",
+    "caloriesPer100g": 282,
+    "proteinPer100g": 2.5
+  },
+  {
+    "id": "185",
+    "nameEn": "Lychee",
+    "nameSr": "Liči",
+    "caloriesPer100g": 66,
+    "proteinPer100g": 0.8
+  },
+  {
+    "id": "186",
+    "nameEn": "Guava",
+    "nameSr": "Guava",
+    "caloriesPer100g": 68,
+    "proteinPer100g": 2.6
+  },
+  {
+    "id": "187",
+    "nameEn": "Jackfruit",
+    "nameSr": "Džekfrut",
+    "caloriesPer100g": 95,
+    "proteinPer100g": 1.7
+  },
+  {
+    "id": "188",
+    "nameEn": "Persimmon",
+    "nameSr": "Japanska jabuka",
+    "caloriesPer100g": 70,
+    "proteinPer100g": 0.6
+  },
+  {
+    "id": "189",
+    "nameEn": "Star Fruit",
+    "nameSr": "Karambola",
+    "caloriesPer100g": 31,
+    "proteinPer100g": 1
+  },
+  {
+    "id": "190",
+    "nameEn": "Tangerine",
+    "nameSr": "Mandarina",
+    "caloriesPer100g": 53,
+    "proteinPer100g": 0.8
+  },
+  {
+    "id": "191",
+    "nameEn": "Clementine",
+    "nameSr": "Klementina",
+    "caloriesPer100g": 47,
+    "proteinPer100g": 0.9
+  },
+  {
+    "id": "192",
+    "nameEn": "Black Beans",
+    "nameSr": "Crni pasulj",
+    "caloriesPer100g": 132,
+    "proteinPer100g": 8.9
+  },
+  {
+    "id": "193",
+    "nameEn": "Lentils",
+    "nameSr": "Sočivo",
+    "caloriesPer100g": 116,
+    "proteinPer100g": 9
+  },
+  {
+    "id": "194",
+    "nameEn": "Chickpeas",
+    "nameSr": "Leća / Slanutak",
+    "caloriesPer100g": 164,
+    "proteinPer100g": 8.9
+  },
+  {
+    "id": "195",
+    "nameEn": "White Beans",
+    "nameSr": "Beli pasulj",
+    "caloriesPer100g": 139,
+    "proteinPer100g": 8.2
+  },
+  {
+    "id": "196",
+    "nameEn": "Soybeans",
+    "nameSr": "Soja",
+    "caloriesPer100g": 173,
+    "proteinPer100g": 16.6
+  },
+  {
+    "id": "197",
+    "nameEn": "Edamame",
+    "nameSr": "Edamame",
+    "caloriesPer100g": 121,
+    "proteinPer100g": 11.9
+  },
+  {
+    "id": "198",
+    "nameEn": "Parsnip",
+    "nameSr": "Paštrnak",
+    "caloriesPer100g": 75,
+    "proteinPer100g": 1.2
+  },
+  {
+    "id": "199",
+    "nameEn": "Fennel",
+    "nameSr": "Komorač",
+    "caloriesPer100g": 31,
+    "proteinPer100g": 1.2
+  },
+  {
+    "id": "200",
+    "nameEn": "Sweet Potato",
+    "nameSr": "Slatki krompir",
+    "caloriesPer100g": 86,
+    "proteinPer100g": 1.6
+  },
+
+  {
+    "id": "201",
+    "nameEn": "Coca Cola",
+    "nameSr": "Koka Kola",
+    "caloriesPer100g": 42,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "202",
+    "nameEn": "Red Bull",
+    "nameSr": "Red Bull",
+    "caloriesPer100g": 45,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "203",
+    "nameEn": "Monster Energy",
+    "nameSr": "Monster",
+    "caloriesPer100g": 50,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "204",
+    "nameEn": "Orange Juice",
+    "nameSr": "Cedjena pomorandža",
+    "caloriesPer100g": 45,
+    "proteinPer100g": 0.7
+  },
+  {
+    "id": "205",
+    "nameEn": "Apple Juice",
+    "nameSr": "Sok od jabuke",
+    "caloriesPer100g": 46,
+    "proteinPer100g": 0.1
+  },
+  {
+    "id": "206",
+    "nameEn": "Pepsi",
+    "nameSr": "Pepsi",
+    "caloriesPer100g": 43,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "207",
+    "nameEn": "Fanta",
+    "nameSr": "Fanta",
+    "caloriesPer100g": 48,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "208",
+    "nameEn": "Sprite",
+    "nameSr": "Sprite",
+    "caloriesPer100g": 39,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "209",
+    "nameEn": "7Up",
+    "nameSr": "7Up",
+    "caloriesPer100g": 38,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "210",
+    "nameEn": "Lipton Ice Tea",
+    "nameSr": "Lipton ledeni čaj",
+    "caloriesPer100g": 30,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "211",
+    "nameEn": "Green Tea",
+    "nameSr": "Zeleni čaj",
+    "caloriesPer100g": 1,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "212",
+    "nameEn": "Black Coffee",
+    "nameSr": "Crna kafa",
+    "caloriesPer100g": 2,
+    "proteinPer100g": 0.1
+  },
+  {
+    "id": "213",
+    "nameEn": "Cappuccino",
+    "nameSr": "Kapućino",
+    "caloriesPer100g": 48,
+    "proteinPer100g": 3
+  },
+  {
+    "id": "214",
+    "nameEn": "Latte",
+    "nameSr": "Late",
+    "caloriesPer100g": 60,
+    "proteinPer100g": 3.2
+  },
+  {
+    "id": "215",
+    "nameEn": "Espresso",
+    "nameSr": "Espreso",
+    "caloriesPer100g": 5,
+    "proteinPer100g": 0.3
+  },
+  {
+    "id": "216",
+    "nameEn": "Chocolate Milk",
+    "nameSr": "Čokoladno mleko",
+    "caloriesPer100g": 89,
+    "proteinPer100g": 3.4
+  },
+  {
+    "id": "217",
+    "nameEn": "Strawberry Milk",
+    "nameSr": "Mleko sa jagodom",
+    "caloriesPer100g": 85,
+    "proteinPer100g": 3.2
+  },
+  {
+    "id": "218",
+    "nameEn": "Almond Milk",
+    "nameSr": "Bademovo mleko",
+    "caloriesPer100g": 15,
+    "proteinPer100g": 0.5
+  },
+  {
+    "id": "219",
+    "nameEn": "Soy Milk",
+    "nameSr": "Sojino mleko",
+    "caloriesPer100g": 33,
+    "proteinPer100g": 3.3
+  },
+  {
+    "id": "220",
+    "nameEn": "Coconut Water",
+    "nameSr": "Kokosova voda",
+    "caloriesPer100g": 19,
+    "proteinPer100g": 0.2
+  },
+  {
+    "id": "221",
+    "nameEn": "Sparkling Water",
+    "nameSr": "Gazirana voda",
+    "caloriesPer100g": 0,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "222",
+    "nameEn": "Still Water",
+    "nameSr": "Negazirana voda",
+    "caloriesPer100g": 0,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "223",
+    "nameEn": "Energy Drink Sugar Free",
+    "nameSr": "Energetski napitak bez šećera",
+    "caloriesPer100g": 5,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "224",
+    "nameEn": "Protein Shake",
+    "nameSr": "Proteinski šejk",
+    "caloriesPer100g": 120,
+    "proteinPer100g": 20
+  },
+  {
+    "id": "225",
+    "nameEn": "Whey Shake",
+    "nameSr": "Whey šejk",
+    "caloriesPer100g": 110,
+    "proteinPer100g": 22
+  },
+  {
+    "id": "226",
+    "nameEn": "Beer",
+    "nameSr": "Pivo",
+    "caloriesPer100g": 43,
+    "proteinPer100g": 0.5
+  },
+  {
+    "id": "227",
+    "nameEn": "Light Beer",
+    "nameSr": "Lako pivo",
+    "caloriesPer100g": 29,
+    "proteinPer100g": 0.3
+  },
+  {
+    "id": "228",
+    "nameEn": "Red Wine",
+    "nameSr": "Crno vino",
+    "caloriesPer100g": 85,
+    "proteinPer100g": 0.1
+  },
+  {
+    "id": "229",
+    "nameEn": "White Wine",
+    "nameSr": "Belo vino",
+    "caloriesPer100g": 82,
+    "proteinPer100g": 0.1
+  },
+  {
+    "id": "230",
+    "nameEn": "Whiskey",
+    "nameSr": "Viski",
+    "caloriesPer100g": 250,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "231",
+    "nameEn": "Vodka",
+    "nameSr": "Votka",
+    "caloriesPer100g": 231,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "232",
+    "nameEn": "Rum",
+    "nameSr": "Rum",
+    "caloriesPer100g": 231,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "233",
+    "nameEn": "Tequila",
+    "nameSr": "Tekila",
+    "caloriesPer100g": 231,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "234",
+    "nameEn": "Gin",
+    "nameSr": "Džin",
+    "caloriesPer100g": 263,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "235",
+    "nameEn": "Smoothie Banana",
+    "nameSr": "Smoothie banana",
+    "caloriesPer100g": 90,
+    "proteinPer100g": 1.2
+  },
+  {
+    "id": "236",
+    "nameEn": "Smoothie Berry",
+    "nameSr": "Smoothie bobičasto voće",
+    "caloriesPer100g": 88,
+    "proteinPer100g": 1.1
+  },
+  {
+    "id": "237",
+    "nameEn": "Iced Coffee",
+    "nameSr": "Ledena kafa",
+    "caloriesPer100g": 45,
+    "proteinPer100g": 1.5
+  },
+  {
+    "id": "238",
+    "nameEn": "Matcha Latte",
+    "nameSr": "Matcha late",
+    "caloriesPer100g": 55,
+    "proteinPer100g": 2.8
+  },
+  {
+    "id": "239",
+    "nameEn": "Hot Chocolate",
+    "nameSr": "Topla čokolada",
+    "caloriesPer100g": 105,
+    "proteinPer100g": 3
+  },
+  {
+    "id": "240",
+    "nameEn": "Lemonade",
+    "nameSr": "Limonada",
+    "caloriesPer100g": 40,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "241",
+    "nameEn": "Cranberry Juice",
+    "nameSr": "Sok od brusnice",
+    "caloriesPer100g": 46,
+    "proteinPer100g": 0.2
+  },
+  {
+    "id": "242",
+    "nameEn": "Pineapple Juice",
+    "nameSr": "Sok od ananasa",
+    "caloriesPer100g": 50,
+    "proteinPer100g": 0.4
+  },
+  {
+    "id": "243",
+    "nameEn": "Tomato Juice",
+    "nameSr": "Sok od paradajza",
+    "caloriesPer100g": 17,
+    "proteinPer100g": 0.8
+  },
+  {
+    "id": "244",
+    "nameEn": "Carrot Juice",
+    "nameSr": "Sok od šargarepe",
+    "caloriesPer100g": 41,
+    "proteinPer100g": 0.9
+  },
+  {
+    "id": "245",
+    "nameEn": "Kombucha",
+    "nameSr": "Kombuča",
+    "caloriesPer100g": 25,
+    "proteinPer100g": 0.2
+  },
+  {
+    "id": "246",
+    "nameEn": "Protein Coffee",
+    "nameSr": "Proteinska kafa",
+    "caloriesPer100g": 80,
+    "proteinPer100g": 10
+  },
+  {
+    "id": "247",
+    "nameEn": "Milk",
+    "nameSr": "Mleko",
+    "caloriesPer100g": 64,
+    "proteinPer100g": 3.4
+  },
+  {
+    "id": "248",
+    "nameEn": "Skim Milk",
+    "nameSr": "Obrano mleko",
+    "caloriesPer100g": 35,
+    "proteinPer100g": 3.4
+  },
+  {
+    "id": "249",
+    "nameEn": "Buttermilk",
+    "nameSr": "Mlaćenica",
+    "caloriesPer100g": 62,
+    "proteinPer100g": 3.3
+  },
+  {
+    "id": "250",
+    "nameEn": "Cider",
+    "nameSr": "Jabučni cider",
+    "caloriesPer100g": 52,
+    "proteinPer100g": 0.1
+  },
+  {
+    "id": "251",
+    "nameEn": "Prosecco",
+    "nameSr": "Proseko",
+    "caloriesPer100g": 80,
+    "proteinPer100g": 0.1
+  },
+  {
+    "id": "252",
+    "nameEn": "Sake",
+    "nameSr": "Sake",
+    "caloriesPer100g": 134,
+    "proteinPer100g": 0.5
+  },
+  {
+    "id": "253",
+    "nameEn": "Ginger Beer",
+    "nameSr": "Đumbir pivo",
+    "caloriesPer100g": 34,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "254",
+    "nameEn": "Tonic Water",
+    "nameSr": "Tonic voda",
+    "caloriesPer100g": 35,
+    "proteinPer100g": 0
+  },
+  {
+    "id": "255",
+    "nameEn": "Chocolate Shake",
+    "nameSr": "Čokoladni šejk",
+    "caloriesPer100g": 130,
+    "proteinPer100g": 6
+  },
+  {
+    "id": "256",
+    "nameEn": "Vanilla Shake",
+    "nameSr": "Vanila šejk",
+    "caloriesPer100g": 125,
+    "proteinPer100g": 6
+  },
+  {
+    "id": "257",
+    "nameEn": "Strawberry Smoothie",
+    "nameSr": "Smoothie jagoda",
+    "caloriesPer100g": 92,
+    "proteinPer100g": 1.3
+  },
+  {
+    "id": "258",
+    "nameEn": "Mango Smoothie",
+    "nameSr": "Smoothie mango",
+    "caloriesPer100g": 95,
+    "proteinPer100g": 1.2
+  },
+  {
+    "id": "259",
+    "nameEn": "Blueberry Juice",
+    "nameSr": "Sok od borovnice",
+    "caloriesPer100g": 48,
+    "proteinPer100g": 0.3
+  },
+  {
+    "id": "260",
+    "nameEn": "Beet Juice",
+    "nameSr": "Sok od cvekle",
+    "caloriesPer100g": 43,
+    "proteinPer100g": 1
+  }
+]

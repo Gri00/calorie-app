@@ -1,98 +1,177 @@
-import { Image } from 'expo-image';
-import { Platform, StyleSheet } from 'react-native';
+import { FOOD_DATABASE } from "@/constants/foods";
+import { Colors } from "@/constants/theme";
+import { useColorScheme } from "@/hooks/use-color-scheme";
+import { MaterialIcons } from "@expo/vector-icons";
+import { useMemo, useState } from "react";
+import {
+  FlatList,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  View,
+} from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 
-import { HelloWave } from '@/components/hello-wave';
-import ParallaxScrollView from '@/components/parallax-scroll-view';
-import { ThemedText } from '@/components/themed-text';
-import { ThemedView } from '@/components/themed-view';
-import { Link } from 'expo-router';
+export default function SearchScreen() {
+  const [query, setQuery] = useState("");
 
-export default function HomeScreen() {
+  const colorScheme = useColorScheme();
+  const theme = Colors[colorScheme ?? "light"];
+
+  const filteredFoods = useMemo(() => {
+    if (!query) return [];
+
+    return FOOD_DATABASE.filter((food) => {
+      return (
+        food.nameEn.toLowerCase().includes(query.toLowerCase()) ||
+        food.nameSr.toLowerCase().includes(query.toLowerCase())
+      );
+    });
+  }, [query]);
+
   return (
-    <ParallaxScrollView
-      headerBackgroundColor={{ light: '#A1CEDC', dark: '#1D3D47' }}
-      headerImage={
-        <Image
-          source={require('@/assets/images/partial-react-logo.png')}
-          style={styles.reactLogo}
-        />
-      }>
-      <ThemedView style={styles.titleContainer}>
-        <ThemedText type="title">Welcome!</ThemedText>
-        <HelloWave />
-      </ThemedView>
-      <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 1: Try it</ThemedText>
-        <ThemedText>
-          Edit <ThemedText type="defaultSemiBold">app/(tabs)/index.tsx</ThemedText> to see changes.
-          Press{' '}
-          <ThemedText type="defaultSemiBold">
-            {Platform.select({
-              ios: 'cmd + d',
-              android: 'cmd + m',
-              web: 'F12',
-            })}
-          </ThemedText>{' '}
-          to open developer tools.
-        </ThemedText>
-      </ThemedView>
-      <ThemedView style={styles.stepContainer}>
-        <Link href="/modal">
-          <Link.Trigger>
-            <ThemedText type="subtitle">Step 2: Explore</ThemedText>
-          </Link.Trigger>
-          <Link.Preview />
-          <Link.Menu>
-            <Link.MenuAction title="Action" icon="cube" onPress={() => alert('Action pressed')} />
-            <Link.MenuAction
-              title="Share"
-              icon="square.and.arrow.up"
-              onPress={() => alert('Share pressed')}
-            />
-            <Link.Menu title="More" icon="ellipsis">
-              <Link.MenuAction
-                title="Delete"
-                icon="trash"
-                destructive
-                onPress={() => alert('Delete pressed')}
-              />
-            </Link.Menu>
-          </Link.Menu>
-        </Link>
+    <SafeAreaView
+      edges={["top", "left", "right"]}
+      style={{
+        flex: 1,
+        backgroundColor: theme.background,
+        paddingHorizontal: 20,
+      }}
+    >
+      <View
+        style={{
+          flexDirection: "row",
+          alignItems: "center",
+          marginBottom: 20,
+          gap: 10,
+        }}
+      >
+        <MaterialIcons name="search" size={28} color={theme.tint} />
 
-        <ThemedText>
-          {`Tap the Explore tab to learn more about what's included in this starter app.`}
-        </ThemedText>
-      </ThemedView>
-      <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 3: Get a fresh start</ThemedText>
-        <ThemedText>
-          {`When you're ready, run `}
-          <ThemedText type="defaultSemiBold">npm run reset-project</ThemedText> to get a fresh{' '}
-          <ThemedText type="defaultSemiBold">app</ThemedText> directory. This will move the current{' '}
-          <ThemedText type="defaultSemiBold">app</ThemedText> to{' '}
-          <ThemedText type="defaultSemiBold">app-example</ThemedText>.
-        </ThemedText>
-      </ThemedView>
-    </ParallaxScrollView>
+        <Text
+          style={{
+            fontSize: 28,
+            fontWeight: "bold",
+            color: theme.tint,
+          }}
+        >
+          Kol`ko kalorija ?
+        </Text>
+      </View>
+
+      {/* SEARCH */}
+      <TextInput
+        placeholder="Pretraži hranu..."
+        placeholderTextColor={theme.icon}
+        value={query}
+        onChangeText={setQuery}
+        style={{
+          backgroundColor: theme.surface,
+          padding: 14,
+          borderRadius: 16,
+          fontSize: 16,
+          color: theme.text,
+          marginBottom: 15,
+        }}
+      />
+
+      {/* RESULTS */}
+      <FlatList
+        data={filteredFoods}
+        keyExtractor={(item) => item.id}
+        keyboardShouldPersistTaps="handled"
+        contentContainerStyle={{ paddingBottom: 120 }}
+        renderItem={({ item }) => {
+          return (
+            <TouchableOpacity
+              style={{
+                backgroundColor: theme.glass,
+                padding: 18,
+                borderRadius: 20,
+                marginBottom: 12,
+              }}
+            >
+              <Text
+                style={{
+                  fontSize: 18,
+                  fontWeight: "600",
+                  color: theme.text,
+                }}
+              >
+                {item.nameEn}
+              </Text>
+
+              <Text
+                style={{
+                  fontSize: 14,
+                  marginTop: 4,
+                  color: theme.icon,
+                }}
+              >
+                {item.nameSr}
+              </Text>
+
+              <View
+                style={{
+                  flexDirection: "row",
+                  alignItems: "center",
+                  marginTop: 8,
+                  gap: 12,
+                  flexWrap: "wrap",
+                }}
+              >
+                <View
+                  style={{
+                    flexDirection: "row",
+                    alignItems: "center",
+                    gap: 4,
+                  }}
+                >
+                  <MaterialIcons
+                    name="local-fire-department"
+                    size={18}
+                    color={theme.accent}
+                  />
+
+                  <Text
+                    style={{
+                      color: theme.accent,
+                      fontWeight: "600",
+                    }}
+                  >
+                    {item.caloriesPer100g} kcal / 100g
+                  </Text>
+                </View>
+
+                {item.proteinPer100g !== undefined && (
+                  <View
+                    style={{
+                      flexDirection: "row",
+                      alignItems: "center",
+                      gap: 4,
+                    }}
+                  >
+                    <MaterialIcons
+                      name="fitness-center"
+                      size={18}
+                      color={theme.tint}
+                    />
+
+                    <Text
+                      style={{
+                        color: theme.text,
+                        fontWeight: "500",
+                      }}
+                    >
+                      {item.proteinPer100g}g protein / 100g
+                    </Text>
+                  </View>
+                )}
+              </View>
+            </TouchableOpacity>
+          );
+        }}
+      />
+    </SafeAreaView>
   );
 }
-
-const styles = StyleSheet.create({
-  titleContainer: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-  },
-  stepContainer: {
-    gap: 8,
-    marginBottom: 8,
-  },
-  reactLogo: {
-    height: 178,
-    width: 290,
-    bottom: 0,
-    left: 0,
-    position: 'absolute',
-  },
-});
